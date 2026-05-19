@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoonRay AI</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>MoonRay AI</h1>
+
+  <div class="upload-box">
+    <input type="file" id="imageInput" accept="image/*">
+  </div>
+
+  <div class="upload-box">
+    <input type="file" id="videoInput" accept="video/*">
+  </div>
+
+  <button id="generateBtn">
+    Generate Motion
+  </button>
+
+  <p id="status"></p>
+
+  <video id="resultVideo" controls></video>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
